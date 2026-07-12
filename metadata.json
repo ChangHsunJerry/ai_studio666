@@ -1,0 +1,6 @@
+{
+  "name": "張庭勛 | 個人學習歷程展示網頁",
+  "description": "台南私立港明高中熱音社主唱張庭勛的個人學習歷程與多元表現成果展示網頁。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
